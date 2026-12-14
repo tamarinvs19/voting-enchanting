@@ -12,7 +12,7 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.badger.votingenchanting.VotingEnchantingMod"
+			"com.github.tamarinvs19.votingenchanting.VotingEnchantingMod"
 		]
 	},
 	"mixins": [

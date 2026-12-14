@@ -68,6 +68,18 @@ publishing {
 	}
 
 	repositories {
-		// Add repositories to publish to here.
+		def githubRepository = System.getenv("GITHUB_REPOSITORY")
+		def githubActor = System.getenv("GITHUB_ACTOR")
+		def githubToken = System.getenv("GITHUB_TOKEN")
+		if (githubRepository && githubActor && githubToken) {
+			maven {
+				name = "GitHubPackages"
+				url = uri("https://maven.pkg.github.com/${githubRepository}")
+				credentials {
+					username = githubActor
+					password = githubToken
+				}
+			}
+		}
 	}
 }

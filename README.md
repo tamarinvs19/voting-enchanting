@@ -29,3 +29,16 @@ The mod jar is placed in `build/libs/voting-enchanting-1.0.0.jar`. It only requi
 ```sh
 ./gradlew test
 ```
+
+## Publishing
+
+The `publish` GitHub Actions workflow builds the mod and publishes it to GitHub Packages when a `v*` tag is pushed or when it is started manually from the Actions tab.
+
+Local publishing is also supported when `GITHUB_REPOSITORY`, `GITHUB_ACTOR`, and a token with `write:packages` are set:
+
+```sh
+GITHUB_REPOSITORY=owner/repo GITHUB_ACTOR=owner GITHUB_TOKEN=... ./gradlew publish
+```
+
+The Maven coordinates are `com.github.tamarinvs19.votingenchanting:voting-enchanting:1.0.0`.
+

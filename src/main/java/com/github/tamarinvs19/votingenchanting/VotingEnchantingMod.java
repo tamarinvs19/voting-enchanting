@@ -1,4 +1,4 @@
-package com.badger.votingenchanting;
+package com.github.tamarinvs19.votingenchanting;
 
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;

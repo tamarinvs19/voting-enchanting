@@ -1,4 +1,4 @@
-package com.badger.votingenchanting.mixin;
+package com.github.tamarinvs19.votingenchanting.mixin;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.tags.BlockTags;

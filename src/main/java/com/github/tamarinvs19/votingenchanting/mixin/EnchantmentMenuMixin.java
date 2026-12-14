@@ -1,6 +1,6 @@
-package com.badger.votingenchanting.mixin;
+package com.github.tamarinvs19.votingenchanting.mixin;
 
-import com.badger.votingenchanting.VoteSelector;
+import com.github.tamarinvs19.votingenchanting.VoteSelector;
 import com.google.common.collect.Lists;
 import java.util.ArrayList;
 import java.util.HashMap;

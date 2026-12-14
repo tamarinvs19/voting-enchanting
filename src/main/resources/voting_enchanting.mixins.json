@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "com.badger.votingenchanting.mixin",
+	"package": "com.github.tamarinvs19.votingenchanting.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
 		"EnchantingTableBlockMixin",

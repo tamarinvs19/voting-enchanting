@@ -1,4 +1,4 @@
-package com.badger.votingenchanting;
+package com.github.tamarinvs19.votingenchanting;
 
 import java.util.List;
 import java.util.Optional;
