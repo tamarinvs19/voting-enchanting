@@ -16,13 +16,13 @@ The random portion of the votes uses the same weighted distribution as vanilla. 
 
 ## Build
 
-Requires Java 25.
+Requires Java 25 and Fabric Loader 0.19.5+.
 
 ```sh
 ./gradlew build
 ```
 
-The mod jar is placed in `build/libs/voting-enchanting-1.0.0.jar`. It only requires Fabric Loader (no Fabric API dependency).
+The mod jar is placed in `build/libs/voting-enchanting-1.0.0-downgrade-fabric-loader-0.19.5.jar`. It only requires Fabric Loader (no Fabric API dependency).
 
 ## Test
 
@@ -40,5 +40,5 @@ Local publishing is also supported when `GITHUB_REPOSITORY`, `GITHUB_ACTOR`, and
 GITHUB_REPOSITORY=owner/repo GITHUB_ACTOR=owner GITHUB_TOKEN=... ./gradlew publish
 ```
 
-The Maven coordinates are `com.github.tamarinvs19.votingenchanting:voting-enchanting:1.0.0`.
+The Maven coordinates are `com.github.tamarinvs19.votingenchanting:voting-enchanting:1.0.0-downgrade-fabric-loader-0.19.5`.
 
